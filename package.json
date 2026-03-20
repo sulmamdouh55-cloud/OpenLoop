@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^12.6.12",
+    "@astrojs/cloudflare": "^13.1.2",
     "@astrojs/node": "^9.5.4",
     "@astrojs/react": "^4.4.2",
     "@supabase/supabase-js": "^2.98.0",
